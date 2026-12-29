@@ -15,9 +15,3 @@ cs2-contabilidade-site/
     └── about-meeting.jpg
 ```
 
-## Como abrir no VS Code
-
-1. Extraia este arquivo `.zip`.
-2. No VS Code, clique em **File → Open Folder…** e selecione a pasta `cs2-contabilidade-site`.
-3. Instale a extensão **Live Server** (se ainda não tiver).
-4. Clique com o botão direito em `index.html` e selecione **Open with Live Server**.
