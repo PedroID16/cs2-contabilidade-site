@@ -99,7 +99,7 @@
         {
           id: 'saude',
           label: 'Área de Saúde',
-          subtitle: 'Médicos, dentistas e clínicas',
+          subtitle: 'Médicos, dentistas, Psicólogos e clínicas',
           serviceValue: 'Contabilidade Consultiva & Comercial',
           desc: 'Contabilidade especializada para profissionais da saúde e consultórios, cuidando das obrigações específicas do setor com precisão e segurança.',
           bullets: [
@@ -129,7 +129,7 @@
           label: 'Terceiro Setor',
           subtitle: 'Associações e organizações',
           serviceValue: 'Auditoria & Asseguração',
-          desc: 'Planos especializados para organizações do terceiro setor que precisam de rigor contábil, transparência para doadores e segurança jurídica.',
+          desc: 'Planos especializados para organizações do Terceiro Setor que precisam de rigor contábil, auditoria, transparência para doadores e segurança jurídica.',
           bullets: [
             'Planos para Terceiro Setor',
             'Auditoria e asseguração',
