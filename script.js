@@ -40,17 +40,68 @@
             'Acompanhamento consultivo próximo com a gestão'
           ]
         },
-        'abertura-simples': {
-          category: 'Contabilidade',
-          title: 'Abertura de Empresas & Simples Nacional',
-          selectValue: 'Abertura de Empresas & Simples Nacional',
+      'abertura-empresas': {
+          category: 'Legal',
+          title: 'Abertura de Empresas',
+          selectValue: 'Abertura de Empresas',
           segmentValue: 'Empresa / Outro',
-          desc: 'Acompanhamento ponta a ponta desde a abertura do CNPJ ou consultório até a apuração mensal de tributos no Simples Nacional.',
+          desc: 'Acompanhamento completo para tirar sua empresa do papel com agilidade, segurança jurídica e enquadramento tributário correto.',
           bullets: [
-            'Abertura de empresas, consultórios e enquadramento societário',
-            'Apuração mensal de tributos no Simples Nacional',
-            'Regularização cadastral e emissão de guias fiscais',
-            'Suporte ágil para MEI e folha de pagamento'
+            'Definição de natureza jurídica e porte empresarial',
+            'Elaboração e registro do contrato social',
+            'Inscrições no CNPJ, Estado e Município',
+            'Liberação de alvarás e licenças iniciais'
+          ]
+        },
+        'regularizacao-certificado-alteracoes': {
+          category: 'Legal',
+          title: 'Regularização, Certificado & Alterações Legais',
+          selectValue: 'Regularização, Certificado & Alterações Legais',
+          segmentValue: 'Empresa / Outro',
+          desc: 'Suporte completo para manter sua empresa regularizada, com certificação digital ativa e alterações societárias conduzidas com segurança.',
+          bullets: [
+            'Regularização cadastral na Receita Federal, Junta Comercial, Estado e Prefeitura',
+            'Emissão e renovação de Certificado Digital (e-CPF e e-CNPJ)',
+            'Alterações legais de endereço, sócios, capital social, CNAE e razão social',
+            'Apoio na emissão de certidões negativas e baixa empresarial'
+          ]
+        },
+        'bpo-dp': {
+          category: 'Departamento Pessoal',
+          title: 'BPO Departamento Pessoal',
+          selectValue: 'BPO Departamento Pessoal',
+          segmentValue: 'Empresa / Outro',
+          desc: 'Terceirização das rotinas de Departamento Pessoal para reduzir erros, cumprir prazos trabalhistas e liberar tempo da gestão.',
+          bullets: [
+            'Admissões, férias, afastamentos e rescisões',
+            'Envio e acompanhamento de eventos no eSocial',
+            'Controle de benefícios e rotinas de ponto',
+            'Suporte direto para dúvidas trabalhistas'
+          ]
+        },
+        'folha-pagamento': {
+          category: 'Departamento Pessoal',
+          title: 'Gestão de Folha de Pagamento',
+          selectValue: 'Gestão de Folha de Pagamento',
+          segmentValue: 'Empresa / Outro',
+          desc: 'Fechamento mensal seguro da folha de pagamento, pró-labore e encargos com emissão pontual de guias.',
+          bullets: [
+            'Cálculo de folha salarial, horas extras e adicionais',
+            'Apuração de pró-labore para sócios',
+            'Emissão de guias de FGTS, INSS e IRRF',
+            'Relatórios claros para conferência e pagamento'
+          ]
+        },
+        'bpo-financeiro': {
+          category: 'BPO Financeiro',
+          title: 'BPO Financeiro Completo',
+          selectValue: 'BPO Financeiro Completo',
+          segmentValue: 'Empresa / Outro',
+          desc: 'Terceirização estratégica da rotina financeira para garantir controle de caixa, previsibilidade e apoio técnico na tomada de decisão.',
+          bullets: [
+            '1. Gestão e Controle Financeiro (caixa, conciliação bancária e classificação de lançamentos)',
+            '2. Planejamento e Análise Financeira (projeções, indicadores e relatórios gerenciais)',
+            '3. Organização de contas a pagar e receber (agendamentos, baixas e controle de vencimentos)'
           ]
         },
         'assessoria-operacional': {
@@ -156,7 +207,7 @@
           id: 'mei',
           label: 'MEI — Microempreendedor',
           subtitle: 'Apoio ao pequeno negócio',
-          serviceValue: 'Abertura de Empresas & Simples Nacional',
+          serviceValue: 'Gestão de Folha de Pagamento',
           desc: 'Suporte prático para quem está começando ou já atua como microempreendedor individual, mantendo obrigações e folha de pagamento em dia.',
           bullets: [
             'Suporte para Microempreendedor',
