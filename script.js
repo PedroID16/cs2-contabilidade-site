@@ -415,6 +415,13 @@
           btn.classList.toggle('active', active);
           btn.setAttribute('aria-selected', String(active));
         });
+
+document.querySelectorAll('[data-open-segment]').forEach(el => {
+        el.addEventListener('click', () => {
+          renderSegment(el.dataset.openSegment);
+        });
+      });
+
         segmentDisplay.innerHTML = `
           <div>
             <div class="seg-display-head">
